@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Indian Independence Day 2026 | 15 August 🇮🇳</title>
+  <meta name="description" content="A cinematic Independence Day 2026 celebration experience honoring the spirit of freedom, unity, and the incredible journey of India. Jai Hind!" />
+  <meta name="theme-color" content="#000000" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🇮🇳</text></svg>" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,500;0,700;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Canvas Confetti CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            saffron: '#FF9933',
+            indiagreen: '#138808',
+            ashokanavy: '#000080',
+          },
+          fontFamily: {
+            heading: ['"Cinzel Decorative"', 'Cinzel', 'serif'],
+            cinzel: ['Cinzel', 'serif'],
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            body: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Complete Embedded Design System & Fallback Layout CSS */
+    :root {
+      --color-saffron: #FF9933;
+      --color-green: #138808;
+      --color-navy: #000080;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      background-color: #000000;
+      color: #ffffff;
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      overflow-x: hidden;
+      width: 100%;
+      min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #050505;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: linear-gradient(to bottom, #FF9933, #ffffff, #138808);
+      border-radius: 3px;
+    }
+
+    /* Fonts & Typography */
+    .font-heading {
+      font-family: 'Cinzel Decorative', 'Cinzel', serif;
+    }
+    .font-cinzel {
+      font-family: 'Cinzel', serif;
+    }
+    .font-serif {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+    .font-body {
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    }
+
+    /* Layout Utility Classes */
+    .relative { position: relative; }
+    .absolute { position: absolute; }
+    .fixed { position: fixed; }
+    .inset-0 { top: 0; right: 0; bottom: 0; left: 0; }
+    .z-0 { z-index: 0; }
+    .z-1 { z-index: 1; }
+    .z-10 { z-index: 10; }
+    .z-20 { z-index: 20; }
+    
+    .w-full { width: 100%; }
+    .h-full { height: 100%; }
+    .h-screen { height: 100vh; }
+    .min-h-screen { min-height: 100vh; }
+    
+    .flex { display: flex; }
+    .flex-col { flex-direction: column; }
+    .items-center { align-items: center; }
+    .justify-center { justify-content: center; }
+    .text-center { text-align: center; }
+    .overflow-hidden { overflow: hidden; }
+    .pointer-events-none { pointer-events: none; }
+    .select-none { user-select: none; }
+
+    /* Tricolor Gradient Text */
+    .text-tricolor {
+      background: linear-gradient(135deg, #FF9933 0%, #FFFFFF 48%, #FFFFFF 52%, #138808 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .text-saffron { color: #FF9933; }
+    .text-indiagreen { color: #138808; }
+
+    /* Glow Effects */
+    .glow-text {
+      text-shadow: 0 0 25px rgba(255, 255, 255, 0.4), 0 0 45px rgba(255, 153, 51, 0.25);
+    }
+    .glow-saffron {
+      text-shadow: 0 0 25px rgba(255, 153, 51, 0.6), 0 0 50px rgba(255, 153, 51, 0.3);
+    }
+    .glow-green {
+      text-shadow: 0 0 25px rgba(19, 136, 8, 0.6), 0 0 50px rgba(19, 136, 8, 0.3);
+    }
+
+    /* Glass Cards */
+    .glass-card-saffron {
+      background: linear-gradient(145deg, rgba(255, 153, 51, 0.08), rgba(0, 0, 0, 0.85));
+      border: 1px solid rgba(255, 153, 51, 0.3);
+      backdrop-filter: blur(16px);
+      box-shadow: 0 20px 50px rgba(255, 153, 51, 0.12);
+      border-radius: 1.25rem;
+    }
+    .glass-card-white {
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.07), rgba(0, 0, 0, 0.85));
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      backdrop-filter: blur(16px);
+      box-shadow: 0 20px 50px rgba(255, 255, 255, 0.06);
+      border-radius: 1.25rem;
+    }
+    .glass-card-green {
+      background: linear-gradient(145deg, rgba(19, 136, 8, 0.08), rgba(0, 0, 0, 0.85));
+      border: 1px solid rgba(19, 136, 8, 0.3);
+      backdrop-filter: blur(16px);
+      box-shadow: 0 20px 50px rgba(19, 136, 8, 0.12);
+      border-radius: 1.25rem;
+    }
+
+    /* Light Sweep Animation */
+    @keyframes lightSweep {
+      0% { transform: translateX(-100%) rotate(25deg); }
+      50% { transform: translateX(100%) rotate(25deg); }
+      100% { transform: translateX(-100%) rotate(25deg); }
+    }
+    .animate-light-sweep {
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: linear-gradient(
+        90deg,
+        transparent 0%,
+        rgba(255, 153, 51, 0.05) 30%,
+        rgba(255, 255, 255, 0.08) 50%,
+        rgba(19, 136, 8, 0.05) 70%,
+        transparent 100%
+      );
+      animation: lightSweep 15s ease-in-out infinite;
+      pointer-events: none;
+    }
+
+    /* Ashoka Chakra Spin */
+    @keyframes rotateChakra {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    .animate-chakra-spin {
+      animation: rotateChakra 60s linear infinite;
+    }
+    .animate-chakra-spin-reverse {
+      animation: rotateChakra 90s linear infinite reverse;
+    }
+
+    /* Button Styling */
+    .btn-salute {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.875rem 2.25rem;
+      font-family: 'Cinzel', serif;
+      font-size: 0.875rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: #ffffff;
+      background: rgba(15, 15, 15, 0.85);
+      border: 1px solid rgba(255, 153, 51, 0.4);
+      border-radius: 9999px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 0 10px 30px rgba(255, 153, 51, 0.2);
+    }
+    .btn-salute:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 15px 40px rgba(255, 153, 51, 0.4);
+      border-color: rgba(255, 255, 255, 0.8);
+      background: rgba(255, 153, 51, 0.15);
+    }
+
+    /* Scroll Indicator bounce */
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(8px); }
+    }
+    .animate-bounce-slow {
+      animation: bounce 2s ease-in-out infinite;
+    }
+  </style>
+</head>
+<body class="bg-black text-white antialiased select-none">
+
+  <!-- ================= HERO SECTION ================= -->
+  <section class="relative w-full h-screen min-h-[720px] flex items-center justify-center overflow-hidden bg-black">
+    <!-- 3D Waving Flag Background Canvas -->
+    <div class="absolute inset-0 z-0 opacity-85">
+      <canvas id="heroFlagCanvas" class="w-full h-full block"></canvas>
+    </div>
+
+    <!-- Floating Tricolor Particles Canvas -->
+    <canvas id="heroParticleCanvas" class="absolute inset-0 z-1 pointer-events-none"></canvas>
+
+    <!-- Dark Vignette Overlay -->
+    <div class="absolute inset-0 z-10 bg-gradient-to-t from-black via-black/60 to-black/40 pointer-events-none"></div>
+    <div class="animate-light-sweep z-10 opacity-30 pointer-events-none"></div>
+
+    <!-- Hero Content -->
+    <div class="relative z-20 max-w-5xl mx-auto px-6 text-center flex flex-col items-center justify-center pt-10">
+      
+      <!-- Date Badge -->
+      <div class="inline-flex items-center gap-3 px-5 py-1.5 rounded-full bg-white/5 border border-white/15 backdrop-blur-md mb-6">
+        <span class="w-2 h-2 rounded-full bg-[#FF9933] animate-ping"></span>
+        <span class="font-body text-xs sm:text-sm font-semibold tracking-[0.25em] uppercase text-amber-200/90">
+          15 AUGUST 2026
+        </span>
+        <span class="w-2 h-2 rounded-full bg-[#138808]"></span>
+      </div>
+
+      <!-- Main Heading -->
+      <h1 class="font-heading text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-black tracking-wider uppercase leading-[1.05] mb-6 drop-shadow-2xl">
+        <span class="text-tricolor glow-text">
+          HAPPY INDEPENDENCE DAY
+        </span>
+      </h1>
+
+      <!-- Subtitle -->
+      <p class="font-body text-base sm:text-lg md:text-xl text-gray-200 max-w-2xl font-light tracking-wide leading-relaxed mb-6">
+        Celebrating the spirit of freedom, unity and the incredible journey of our nation.
+      </p>
+
+      <!-- Quote -->
+      <blockquote class="font-serif italic text-lg sm:text-xl md:text-2xl text-amber-100/90 max-w-3xl px-6 py-3 border-y border-amber-500/30 my-2">
+        “Freedom is not just a celebration; it is a responsibility to build a better tomorrow.”
+      </blockquote>
+
+      <!-- Jai Hind -->
+      <div class="mt-6 font-cinzel text-xl sm:text-2xl font-bold tracking-[0.2em] uppercase text-white flex items-center gap-3">
+        <span class="glow-saffron">JAI HIND</span>
+        <span class="text-2xl">🇮🇳</span>
+      </div>
+    </div>
+
+    <!-- Scroll Down Prompt -->
+    <div class="absolute bottom-6 z-20 flex flex-col items-center gap-2 cursor-pointer text-gray-400 hover:text-white transition-colors" onclick="window.scrollTo({ top: window.innerHeight, behavior: 'smooth' })">
+      <span class="font-body text-[10px] tracking-[0.25em] uppercase">SCROLL TO EXPERIENCE</span>
+      <svg class="w-5 h-5 text-amber-400 animate-bounce-slow" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+      </svg>
+    </div>
+  </section>
+
+
+  <!-- ================= STORYTELLING SCROLL SECTIONS ================= -->
+  
+  <!-- CHAPTER I — FREEDOM -->
+  <section class="relative min-h-[85vh] py-24 flex items-center justify-center overflow-hidden border-b border-white/5 bg-black">
+    <canvas id="saffronParticleCanvas" class="absolute inset-0 z-1 pointer-events-none"></canvas>
+    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-[#FF9933]/10 rounded-full blur-[140px] pointer-events-none"></div>
+
+    <div class="relative z-10 max-w-4xl mx-auto px-6 text-center">
+      <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/30 mb-8">
+        <span class="text-amber-400">🔥</span>
+        <span class="font-body text-xs font-semibold tracking-[0.25em] text-amber-300 uppercase">
+          CHAPTER I — FREEDOM
+        </span>
+      </div>
+
+      <h2 class="font-heading text-3xl sm:text-5xl md:text-6xl font-bold tracking-wide uppercase text-saffron glow-saffron mb-8">
+        THE SPIRIT OF FREEDOM
+      </h2>
+
+      <div class="glass-card-saffron p-6 sm:p-12 relative">
+        <p class="font-serif italic text-lg sm:text-2xl md:text-3xl text-gray-100 font-normal leading-relaxed">
+          “Today, we remember the courage, sacrifices and dreams that shaped our journey towards freedom.”
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHAPTER II — UNITY -->
+  <section class="relative min-h-[85vh] py-24 flex items-center justify-center overflow-hidden border-b border-white/5 bg-black">
+    <canvas id="whiteParticleCanvas" class="absolute inset-0 z-1 pointer-events-none"></canvas>
+
+    <!-- Rotating Authentic Ashoka Chakra Background Emblem -->
+    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 opacity-20 pointer-events-none animate-chakra-spin">
+      <svg width="450" height="450" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+        <!-- Outer Rim -->
+        <circle cx="100" cy="100" r="90" fill="none" stroke="#000080" stroke-width="4"/>
+        <circle cx="100" cy="100" r="86" fill="none" stroke="#000080" stroke-width="1.5"/>
+        <!-- Inner Hub -->
+        <circle cx="100" cy="100" r="18" fill="#000080"/>
+        <!-- 24 Radial Spokes -->
+        <g id="chakraSpokesGroup"></g>
+      </svg>
+    </div>
+
+    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[550px] h-[550px] bg-blue-900/15 rounded-full blur-[160px] pointer-events-none"></div>
+
+    <div class="relative z-10 max-w-4xl mx-auto px-6 text-center">
+      <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/10 border border-white/25 mb-8">
+        <span class="text-blue-300">🤍</span>
+        <span class="font-body text-xs font-semibold tracking-[0.25em] text-gray-200 uppercase">
+          CHAPTER II — UNITY
+        </span>
+      </div>
+
+      <h2 class="font-heading text-3xl sm:text-5xl md:text-6xl font-bold tracking-wide uppercase text-white glow-text mb-8">
+        ONE NATION. ONE HEART.
+      </h2>
+
+      <div class="glass-card-white p-6 sm:p-12 relative">
+        <p class="font-serif italic text-lg sm:text-2xl md:text-3xl text-gray-100 font-normal leading-relaxed">
+          “Different cultures. Different languages. Different traditions. Yet one beautiful nation united by a shared spirit.”
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHAPTER III — OUR FUTURE -->
+  <section class="relative min-h-[85vh] py-24 flex items-center justify-center overflow-hidden border-b border-white/5 bg-black">
+    <canvas id="greenParticleCanvas" class="absolute inset-0 z-1 pointer-events-none"></canvas>
+    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-[#138808]/15 rounded-full blur-[140px] pointer-events-none"></div>
+
+    <div class="relative z-10 max-w-4xl mx-auto px-6 text-center">
+      <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/30 mb-8">
+        <span class="text-emerald-400">🧭</span>
+        <span class="font-body text-xs font-semibold tracking-[0.25em] text-emerald-300 uppercase">
+          CHAPTER III — OUR FUTURE
+        </span>
+      </div>
+
+      <h2 class="font-heading text-3xl sm:text-5xl md:text-6xl font-bold tracking-wide uppercase text-indiagreen glow-green mb-8">
+        A NEW INDIA. A NEW TOMORROW.
+      </h2>
+
+      <div class="glass-card-green p-6 sm:p-12 relative">
+        <p class="font-serif italic text-lg sm:text-2xl md:text-3xl text-gray-100 font-normal leading-relaxed">
+          “Let us carry the values of freedom forward and create a future filled with courage, innovation, compassion and opportunity.”
+        </p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ================= QUOTE SECTION ================= -->
+  <section class="relative py-32 px-6 bg-black overflow-hidden border-b border-white/5">
+    <div class="animate-light-sweep z-0 opacity-40 pointer-events-none"></div>
+    <div class="absolute top-1/2 left-1/4 -translate-y-1/2 w-96 h-96 bg-[#FF9933]/15 rounded-full blur-[140px] pointer-events-none"></div>
+    <div class="absolute top-1/2 right-1/4 -translate-y-1/2 w-96 h-96 bg-[#138808]/15 rounded-full blur-[140px] pointer-events-none"></div>
+
+    <div class="relative z-10 max-w-5xl mx-auto text-center">
+      <div class="relative inline-block">
+        <span class="absolute -top-12 -left-6 sm:-left-12 font-serif text-7xl sm:text-9xl text-amber-500/20 pointer-events-none">“</span>
+        <blockquote class="font-serif text-2xl sm:text-4xl md:text-5xl font-medium text-white leading-tight tracking-wide px-4 sm:px-12 my-6">
+          “Let freedom inspire us, unity strengthen us, and hope guide us toward a brighter tomorrow.”
+        </blockquote>
+        <span class="absolute -bottom-16 -right-6 sm:-right-12 font-serif text-7xl sm:text-9xl text-emerald-500/20 pointer-events-none">”</span>
+      </div>
+
+      <div class="mt-12 font-heading text-xl sm:text-2xl md:text-3xl font-bold tracking-widest text-amber-300 uppercase glow-saffron flex items-center justify-center gap-3">
+        <span>HAPPY INDEPENDENCE DAY</span>
+        <span class="text-3xl">🇮🇳</span>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ================= FINAL CLOSING SECTION ================= -->
+  <section class="relative w-full min-h-screen py-24 flex items-center justify-center overflow-hidden bg-black">
+    <!-- Closing Flag Background Canvas -->
+    <div class="absolute inset-0 z-0 opacity-70">
+      <canvas id="closingFlagCanvas" class="w-full h-full block"></canvas>
+    </div>
+
+    <!-- Final Tricolor Particles Canvas -->
+    <canvas id="finalParticleCanvas" class="absolute inset-0 z-1 pointer-events-none"></canvas>
+
+    <!-- Vignette -->
+    <div class="absolute inset-0 z-10 bg-gradient-to-t from-black via-black/80 to-black/60 pointer-events-none"></div>
+
+    <!-- Glowing Ashoka Chakra Background -->
+    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-10 opacity-20 pointer-events-none animate-chakra-spin-reverse">
+      <svg width="550" height="550" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="100" cy="100" r="90" fill="none" stroke="#000080" stroke-width="4"/>
+        <circle cx="100" cy="100" r="86" fill="none" stroke="#000080" stroke-width="1.5"/>
+        <circle cx="100" cy="100" r="18" fill="#000080"/>
+        <g id="chakraSpokesGroupFinal"></g>
+      </svg>
+    </div>
+
+    <div class="relative z-20 max-w-4xl mx-auto px-6 text-center flex flex-col items-center">
+      
+      <!-- Flag Badge Icon -->
+      <div class="mb-8 p-4 rounded-full bg-white/5 border border-white/10 backdrop-blur-xl shadow-2xl">
+        <svg width="70" height="70" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="100" cy="100" r="90" fill="none" stroke="#FFFFFF" stroke-width="4"/>
+          <circle cx="100" cy="100" r="18" fill="#FFFFFF"/>
+          <g id="chakraSpokesGroupBadge"></g>
+        </svg>
+      </div>
+
+      <!-- Large Heading -->
+      <h2 class="font-heading text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-black tracking-wider uppercase leading-none mb-6 drop-shadow-2xl">
+        <span class="text-tricolor glow-text">
+          HAPPY INDEPENDENCE DAY
+        </span>
+      </h2>
+
+      <!-- Date -->
+      <div class="font-body text-xl sm:text-2xl font-bold tracking-[0.35em] text-amber-300 uppercase mb-8 glow-saffron">
+        15 AUGUST 2026
+      </div>
+
+      <!-- Jai Hind -->
+      <div class="font-heading text-3xl sm:text-5xl font-black tracking-[0.25em] uppercase text-white flex items-center justify-center gap-4 mb-12 drop-shadow-2xl">
+        <span class="glow-text">JAI HIND</span>
+        <span class="text-4xl">🇮🇳</span>
+      </div>
+
+      <!-- Salute Action Button -->
+      <button onclick="triggerSaluteConfetti()" class="btn-salute">
+        <span>✨ SALUTE & CELEBRATE</span>
+      </button>
+
+    </div>
+  </section>
+
+
+  <!-- ================= JAVASCRIPT ENGINE ================= -->
+  <script>
+    // 1. Generate 24 Spokes SVG for Ashoka Chakra Elements
+    function renderChakraSpokes(groupId, color = '#000080') {
+      const g = document.getElementById(groupId);
+      if (!g) return;
+      let html = '';
+      for (let i = 0; i < 24; i++) {
+        const angleDeg = i * 15;
+        const angleRad = (angleDeg * Math.PI) / 180;
+        const x2 = 100 + 82 * Math.cos(angleRad);
+        const y2 = 100 + 82 * Math.sin(angleRad);
+
+        const a1 = ((angleDeg - 2.5) * Math.PI) / 180;
+        const a2 = ((angleDeg + 2.5) * Math.PI) / 180;
+        const bx1 = 100 + 18 * Math.cos(a1);
+        const by1 = 100 + 18 * Math.sin(a1);
+        const bx2 = 100 + 18 * Math.cos(a2);
+        const by2 = 100 + 18 * Math.sin(a2);
+
+        html += `<polygon points="${bx1},${by1} ${x2},${y2} ${bx2},${by2}" fill="${color}" />`;
+      }
+      g.innerHTML = html;
+    }
+
+    renderChakraSpokes('chakraSpokesGroup', '#000080');
+    renderChakraSpokes('chakraSpokesGroupFinal', '#000080');
+    renderChakraSpokes('chakraSpokesGroupBadge', '#FFFFFF');
+
+
+    // 2. Interactive 3D Flag Waving Canvas Simulation
+    function setupWavingFlagCanvas(canvasId, imgSrc) {
+      const canvas = document.getElementById(canvasId);
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+
+      const img = new Image();
+      img.src = imgSrc;
+
+      let width = (canvas.width = canvas.parentElement ? canvas.parentElement.clientWidth : window.innerWidth);
+      let height = (canvas.height = canvas.parentElement ? canvas.parentElement.clientHeight : window.innerHeight);
+
+      const mouse = { x: 0, y: 0, targetX: 0, targetY: 0 };
+
+      window.addEventListener('mousemove', (e) => {
+        const rect = canvas.getBoundingClientRect();
+        mouse.targetX = (e.clientX - rect.left - rect.width / 2) / (rect.width / 2);
+        mouse.targetY = (e.clientY - rect.top - rect.height / 2) / (rect.height / 2);
+      });
+
+      window.addEventListener('resize', () => {
+        if (canvas.parentElement) {
+          width = canvas.width = canvas.parentElement.clientWidth;
+          height = canvas.height = canvas.parentElement.clientHeight;
+        }
+      });
+
+      let waveTime = 0;
+
+      function render() {
+        mouse.x += (mouse.targetX - mouse.x) * 0.05;
+        mouse.y += (mouse.targetY - mouse.y) * 0.05;
+        waveTime += 0.04;
+
+        ctx.clearRect(0, 0, width, height);
+
+        if (img.complete && img.naturalWidth > 0) {
+          const imgAspect = img.naturalWidth / img.naturalHeight;
+          const canvasAspect = width / height;
+          let drawW, drawH, offsetX, offsetY;
+
+          if (canvasAspect > imgAspect) {
+            drawW = width * 1.1;
+            drawH = drawW / imgAspect;
+          } else {
+            drawH = height * 1.1;
+            drawW = drawH * imgAspect;
+          }
+          offsetX = (width - drawW) / 2 + mouse.x * 25;
+          offsetY = (height - drawH) / 2 + mouse.y * 20;
+
+          const slices = 36;
+          const sliceWidth = drawW / slices;
+
+          ctx.save();
+          ctx.translate(width / 2, height / 2);
+          ctx.rotate((mouse.x * Math.PI) / 120);
+          ctx.scale(1 + Math.abs(mouse.x * 0.02), 1 + Math.abs(mouse.y * 0.02));
+          ctx.translate(-width / 2, -height / 2);
+
+          for (let i = 0; i < slices; i++) {
+            const sx = (i / slices) * img.naturalWidth;
+            const sw = img.naturalWidth / slices;
+            const dx = offsetX + i * sliceWidth;
+            const waveOffset = Math.sin(waveTime + i * 0.25) * 14 + Math.cos(waveTime * 0.7 + i * 0.15) * 8;
+            const dy = offsetY + waveOffset;
+
+            ctx.drawImage(img, sx, 0, sw, img.naturalHeight, dx, dy, sliceWidth + 0.8, drawH);
+
+            const shade = Math.sin(waveTime + i * 0.25);
+            ctx.fillStyle = shade > 0 ? `rgba(255, 255, 255, ${shade * 0.08})` : `rgba(0, 0, 0, ${Math.abs(shade) * 0.12})`;
+            ctx.fillRect(dx, dy, sliceWidth + 0.8, drawH);
+          }
+
+          ctx.restore();
+        } else {
+          // Fallback ambient animated dynamic tricolor canvas wave before image loads
+          ctx.fillStyle = '#050505';
+          ctx.fillRect(0, 0, width, height);
+        }
+
+        // Vignette
+        const grad = ctx.createRadialGradient(width / 2, height / 2, width * 0.2, width / 2, height / 2, width * 0.7);
+        grad.addColorStop(0, 'rgba(0,0,0,0)');
+        grad.addColorStop(0.7, 'rgba(0,0,0,0.6)');
+        grad.addColorStop(1, 'rgba(0,0,0,0.95)');
+        ctx.fillStyle = grad;
+        ctx.fillRect(0, 0, width, height);
+
+        requestAnimationFrame(render);
+      }
+
+      img.onload = render;
+      if (img.complete) render();
+      render();
+    }
+
+    setupWavingFlagCanvas('heroFlagCanvas', './assets/hero_flag.png');
+    setupWavingFlagCanvas('closingFlagCanvas', './assets/closing_flag.png');
+
+
+    // 3. Particle Canvas Engine
+    function initParticleCanvas(canvasId, theme = 'tricolor', density = 40) {
+      const canvas = document.getElementById(canvasId);
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+
+      let width = (canvas.width = window.innerWidth);
+      let height = (canvas.height = window.innerHeight);
+
+      window.addEventListener('resize', () => {
+        width = canvas.width = window.innerWidth;
+        height = canvas.height = window.innerHeight;
+      });
+
+      const getColors = () => {
+        if (theme === 'saffron') return ['rgba(255, 153, 51, ', 'rgba(255, 180, 80, '];
+        if (theme === 'white') return ['rgba(255, 255, 255, ', 'rgba(220, 225, 240, '];
+        if (theme === 'green') return ['rgba(19, 136, 8, ', 'rgba(34, 197, 94, '];
+        return ['rgba(255, 153, 51, ', 'rgba(255, 255, 255, ', 'rgba(19, 136, 8, '];
+      };
+
+      const colors = getColors();
+
+      const particles = Array.from({ length: density }, () => ({
+        x: Math.random() * width,
+        y: Math.random() * height,
+        size: Math.random() * 3 + 1,
+        speedX: (Math.random() - 0.5) * 0.4,
+        speedY: -Math.random() * 0.6 - 0.2,
+        opacity: Math.random() * 0.6 + 0.2,
+        pulseSpeed: Math.random() * 0.02 + 0.005,
+        colorBase: colors[Math.floor(Math.random() * colors.length)],
+      }));
+
+      function render() {
+        ctx.clearRect(0, 0, width, height);
+
+        particles.forEach((p) => {
+          p.x += p.speedX;
+          p.y += p.speedY;
+
+          if (p.y < -10) p.y = height + 10;
+          if (p.x < -10) p.x = width + 10;
+          if (p.x > width + 10) p.x = -10;
+
+          p.opacity += Math.sin(Date.now() * p.pulseSpeed) * 0.005;
+          const currentOpacity = Math.max(0.1, Math.min(0.8, p.opacity));
+
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+          ctx.fillStyle = `${p.colorBase}${currentOpacity})`;
+          ctx.fill();
+        });
+
+        requestAnimationFrame(render);
+      }
+
+      render();
+    }
+
+    initParticleCanvas('heroParticleCanvas', 'tricolor', 50);
+    initParticleCanvas('saffronParticleCanvas', 'saffron', 40);
+    initParticleCanvas('whiteParticleCanvas', 'white', 30);
+    initParticleCanvas('greenParticleCanvas', 'green', 40);
+    initParticleCanvas('finalParticleCanvas', 'tricolor', 45);
+
+
+    // 4. Confetti Salute Function
+    function triggerSaluteConfetti() {
+      if (typeof confetti === 'function') {
+        confetti({
+          particleCount: 120,
+          spread: 80,
+          origin: { y: 0.6 },
+          colors: ['#FF9933', '#FFFFFF', '#138808'],
+        });
+      }
+    }
+  </script>
+</body>
+</html>
